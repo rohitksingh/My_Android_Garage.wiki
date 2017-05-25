@@ -23,7 +23,6 @@ Activating components.
 So these components(Not all four actually) are activated by Intent objects.
 
 ## Meeting With Intent
-Chu Boo Hoo Foo meet Intent
 They invited intent one day and sat all together and ask him 
 To do the communication part for them
 Intent said that he will do the job if they change their names
