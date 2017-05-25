@@ -1,4 +1,4 @@
-I personally believe that if you want to learn basic of Android application development 
+****I personally believe that if you want to learn basic of Android application development 
 [Android Developper](https://developer.android.com/index.html) is the best place to start.
 According to official documents, An android app has 4 main components.
 1)Activity
