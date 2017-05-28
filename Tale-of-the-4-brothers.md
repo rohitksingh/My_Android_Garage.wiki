@@ -1,10 +1,10 @@
 I personally believe that if you want to learn basic of Android application development 
 [Android Developer](https://developer.android.com/index.html) is the best place to start.
-Coming back to the four brothers android developer documents say this. According to official documents, An android app has 4 main components.
-1)Activity
-2)Service
-3)Broadcast Receiver
-4)Content Resolver
+Coming back to the four brothers android developer documents say this. According to official documents, An android app has 4 main components.      
+1)Activity        
+2)Service        
+3)Broadcast Receiver       
+4)Content Resolver       
 
 These are the four brothers
 Chu, Boo, Hoo, Foo
